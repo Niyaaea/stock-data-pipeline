@@ -1,5 +1,7 @@
 # Stock Market Data Pipeline with Dagster
 
+> **Assignment Submission for 8byte Internship Program**
+
 A Dockerized data pipeline that automatically fetches, processes, and stores stock market data using Dagster orchestration and PostgreSQL database.
 
 ## Features
@@ -20,8 +22,9 @@ A Dockerized data pipeline that automatically fetches, processes, and stores sto
 
 ## Prerequisites
 
-- Docker and Docker Compose installed
+- Docker and Docker Compose installed ([Installation Guide](https://docs.docker.com/get-docker/))
 - Alpha Vantage API key (free from https://www.alphavantage.co/support/#api-key)
+- Git (for cloning the repository)
 
 ## Project Structure
 ```
@@ -172,6 +175,14 @@ To make changes to the pipeline:
 1. Modify files in `my_dagster_project/`
 2. Restart services: `docker-compose restart dagster`
 3. Changes will be reflected in the Dagster UI
+
+## Screenshots
+
+See the `screenshots/` folder for:
+- Dagster UI with successful pipeline runs
+- Database records showing stored stock data
+- Schedule configuration
+- Docker containers running
 
 ## License
 
