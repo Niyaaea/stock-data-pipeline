@@ -54,7 +54,7 @@ cd my_dagster_project
 Create a `.env` file in the project root (already created) and ensure it contains:
 ```env
 # Stock API Configuration
-STOCK_API_KEY=your_alpha_vantage_api_key_here
+STOCK_API_KEY=your_alpha_vantage_api_key
 STOCK_SYMBOL=IBM
 
 # PostgreSQL Configuration
@@ -65,7 +65,7 @@ POSTGRES_USER=dagster
 POSTGRES_PASSWORD=dagster_password
 ```
 
-**Important**: Replace `your_alpha_vantage_api_key_here` with your actual Alpha Vantage API key.
+
 
 ### 3. Build and Run the Pipeline
 
